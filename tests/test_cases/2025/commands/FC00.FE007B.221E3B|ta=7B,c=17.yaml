@@ -1,0 +1,8 @@
+command_id: FC00.FE007B.221E3B|ta=7B,c=17
+test_cases:
+- expected_values:
+    Q6E_HVBAT_V: 639
+  response: 17FE007B05621E3B27F0
+- expected_values:
+    Q6E_HVBAT_V: 736
+  response: 17FE007B05621E3B2E00

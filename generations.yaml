@@ -1,0 +1,8 @@
+references:
+  - "https://en.wikipedia.org/wiki/Audi_Q6_e-tron"
+
+generations:
+  - name: "First Generation"
+    start_year: 2024
+    end_year: null
+    description: "Battery-electric crossover on the Premium Platform Electric (PPE), shared with the Porsche Macan Electric. 800 V architecture and a 100 kWh battery, rear- or dual-motor quattro drive."

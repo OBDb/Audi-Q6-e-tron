@@ -1,0 +1,26 @@
+command_id: FC00.FE007B.221E0E|ta=7B,c=17
+test_cases:
+- expected_values:
+    Q6E_HVBAT_T_MAX: 23.11328
+    Q6E_HVBAT_T_MAX_ID: 3585
+  response: 17FE007B07621E0E7B1D0E01
+- expected_values:
+    Q6E_HVBAT_T_MAX: 25.28906
+    Q6E_HVBAT_T_MAX_ID: 3588
+  response: 17FE007B07621E0E7D4A0E04
+- expected_values:
+    Q6E_HVBAT_T_MAX: 29.01172
+    Q6E_HVBAT_T_MAX_ID: 768
+  response: 17FE007B07621E0E81030300
+- expected_values:
+    Q6E_HVBAT_T_MAX: 30.01172
+    Q6E_HVBAT_T_MAX_ID: 768
+  response: 17FE007B07621E0E82030300
+- expected_values:
+    Q6E_HVBAT_T_MAX: 30.34766
+    Q6E_HVBAT_T_MAX_ID: 3589
+  response: 17FE007B07621E0E82590E05
+- expected_values:
+    Q6E_HVBAT_T_MAX: 31.34766
+    Q6E_HVBAT_T_MAX_ID: 3589
+  response: 17FE007B07621E0E83590E05

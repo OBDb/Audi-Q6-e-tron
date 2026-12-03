@@ -1,0 +1,37 @@
+command_id: 710.77A.222AB5|fc=1
+test_cases:
+- expected_values:
+    Q6E_RANGE_EST_CAN: 104
+  response: |-
+    77A100D622AB5006807
+    77A21FE006807FE0000
+- expected_values:
+    Q6E_RANGE_EST_CAN: 111
+  response: |-
+    77A100D622AB5006F07
+    77A21FE006F07FE0000
+- expected_values:
+    Q6E_RANGE_EST_CAN: 160
+  response: |-
+    77A100D622AB500A007
+    77A21FE00A007FE0000
+- expected_values:
+    Q6E_RANGE_EST_CAN: 254
+  response: |-
+    77A100D622AB500FE07
+    77A21FE00FE07FE0000
+- expected_values:
+    Q6E_RANGE_EST_CAN: 279
+  response: |-
+    77A100D622AB5011707
+    77A21FE011707FE0000
+- expected_values:
+    Q6E_RANGE_EST_CAN: 340
+  response: |-
+    77A100D622AB5015400
+    77A2100015400000000
+- expected_values:
+    Q6E_RANGE_EST_CAN: 419
+  response: |-
+    77A100D622AB501A307
+    77A21FE01A307FE0000
