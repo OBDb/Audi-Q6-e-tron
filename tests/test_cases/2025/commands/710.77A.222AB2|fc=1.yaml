@@ -1,0 +1,20 @@
+command_id: 710.77A.222AB2|fc=1
+test_cases:
+- expected_values:
+    Q6E_HVBAT_CAP: 91.2
+  response: 77A07622AB207200400
+- expected_values:
+    Q6E_HVBAT_CAP: 91.25
+  response: 77A07622AB207210400
+- expected_values:
+    Q6E_HVBAT_CAP: 91.3
+  response: 77A07622AB207220400
+- expected_values:
+    Q6E_HVBAT_CAP: 94.25
+  response: 77A07622AB2075D0400
+- expected_values:
+    Q6E_HVBAT_CAP: 94.3
+  response: 77A07622AB2075E0400
+- expected_values:
+    Q6E_HVBAT_CAP: 102.25
+  response: 77A07622AB207FD0401

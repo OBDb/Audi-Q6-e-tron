@@ -1,0 +1,30 @@
+command_id: 710.77A.222A53|fc=1
+test_cases:
+- expected_values:
+    Q6E_DCDC_I: 17
+    Q6E_DCDC_I_RSV: 294
+    Q6E_DCDC_V_LOW: 13.2
+  response: |-
+    77A100A622A53840210
+    77A2103250200AAAAAA
+- expected_values:
+    Q6E_DCDC_I: 41
+    Q6E_DCDC_I_RSV: 257
+    Q6E_DCDC_V_LOW: 13.9
+  response: |-
+    77A100A622A538B0228
+    77A2103000200AAAAAA
+- expected_values:
+    Q6E_DCDC_I: 0
+    Q6E_DCDC_I_RSV: 0
+    Q6E_DCDC_V_LOW: 14.3
+  response: |-
+    77A100A622A538F01FF
+    77A2101FF0000AAAAAA
+- expected_values:
+    Q6E_DCDC_I: 36
+    Q6E_DCDC_I_RSV: 243
+    Q6E_DCDC_V_LOW: 14.8
+  response: |-
+    77A100A622A53940223
+    77A2102F20200AAAAAA

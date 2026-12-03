@@ -1,0 +1,22 @@
+command_id: 710.77A.222AB8|fc=1
+test_cases:
+- expected_values:
+    Q6E_HVBAT_KWH: 0
+  response: |-
+    77A100B622AB8000000
+    77A210000000000AAAA
+- expected_values:
+    Q6E_HVBAT_KWH: 25.175
+  response: |-
+    77A100B622AB8000003
+    77A21EF00000000AAAA
+- expected_values:
+    Q6E_HVBAT_KWH: 31.65
+  response: |-
+    77A100B622AB8000004
+    77A21F200000000AAAA
+- expected_values:
+    Q6E_HVBAT_KWH: 83.95
+  response: |-
+    77A100B622AB800000D
+    77A211E00000000AAAA

@@ -1,0 +1,30 @@
+command_id: DB33.0142
+test_cases:
+- expected_values:
+    VPWR: 13.55
+  response: |-
+    18DAF10404414235DD
+    18DAF11404414234EE
+- expected_values:
+    VPWR: 14.4
+  response: |-
+    18DAF1040441423901
+    18DAF1140441423840
+- expected_values:
+    VPWR: 14.609
+  response: |-
+    18DAF1140441420000
+    18DAF1040441423911
+- expected_values:
+    VPWR: 14.18
+  response: 18DAF1140441423764
+- expected_values:
+    VPWR: 14.503
+  response: |-
+    18DAF11404414237FA
+    18DAF10404414238A7
+- expected_values:
+    VPWR: 14.625
+  response: |-
+    18DAF114044142385E
+    18DAF1040441423921
